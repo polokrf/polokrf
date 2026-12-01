@@ -53,10 +53,15 @@
 ### 🧰 Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe_(Test)-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
 ![Multer](https://img.shields.io/badge/Multer-FF6F00?style=for-the-badge&logoColor=white)
 ![EJS](https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black)
+
+### 🧠 AI / LLM
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&logoColor=white)
 
 ### 🤖 AI Workflow
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
@@ -84,6 +89,7 @@
     <img src="https://react-hook-form.com/images/logo/react-hook-form-logo-only.svg" width="40"/>
     <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="40"/>
     <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" width="40"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40"/>
   </p>
 
 </div>
@@ -109,7 +115,7 @@
       </a>
     </td>
     <td align="center">
-      <a href="https://nexus-school2.netlify.app" target="_blank">
+      <a href="https://unicore-client.vercel.app/" target="_blank">
         <img src="https://i.ibb.co.com/BHKPcM4s/school-mangement.png" height="100"/>
       </a>
     </td>
