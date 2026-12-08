@@ -1,5 +1,5 @@
 <!-- Banner -->
-<img src="assets/new.png" width="100%" height="400" alt="banner" />
+<img src="assets/github-banner-polok-kumar.png" width="100%" height="400" alt="banner" />
 
 <h1 align="center">Hi 👋, I'm Polok Kumar</h1>
 <h3 align="center">A Passionate MERN Stack Developer from Bangladesh</h3>
