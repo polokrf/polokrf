@@ -2,18 +2,21 @@
 <img src="assets/github-banner-polok-kumar.png" width="100%" height="400" alt="banner" />
 
 <h1 align="center">Hi 👋, I'm Polok Kumar</h1>
-<h3 align="center">A Passionate MERN Stack Developer from Bangladesh</h3>
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=34BE78&center=true&vCenter=true&width=750&lines=Full-Stack+Developer+from+Bangladesh;Building+Web+Apps+with+Next.js+%26+Node.js;Building+LLM-Powered+Products+with+LangChain+%26+RAG;Open+to+Work" alt="Typing animation" />
+</h3>
 
 <br/>
 
 ## 👨‍💻 About Me
-- 🚀 Full-Stack Developer specializing in the **MERN Stack** & **Next.js**
-- 🛠️ Built 3 production-level projects: **DoChat** (real-time chat with Socket.IO), a **Blood Donation Platform** (role-based dashboard + Stripe), and a **School Management Platform** (team project with an AI chatbot)
-- ⚡ Comfortable across the stack: React, Tailwind CSS, Node.js, Express, MongoDB, PostgreSQL, Prisma, and Redis
-- 💻 Passionate about clean, maintainable code and smooth UI/UX
-- 📚 Currently deepening my skills in **TypeScript**, **Prisma**, and AI-assisted development
-- 🎯 Actively seeking a **Full-Stack Developer** role (open to Frontend / Backend positions too)
-- 📫 Open to collaboration and freelance opportunities
+- 🚀 Full-Stack Developer specializing in **TypeScript**, **Next.js**, **Node.js** and **PostgreSQL**
+- 🛠️ Built 3 production-level projects end to end: **UniCore** (university management system), **DoChat** (real-time chat) and a **Blood Donation Platform**
+- 🤖 Building AI features with **LangChain** and **RAG**: chatbots and assistants for real products
+- ⚡ Comfortable across the stack: React, Tailwind CSS, Express, MongoDB, Prisma, Redis, Socket.IO and Docker
+- 💻 I care about clean, maintainable code and smooth UI/UX
+- 🎯 Open to **Full-Stack**, React, Node.js and Next.js roles: full-time, part-time, on-site, hybrid or remote
+- 📫 Also open to freelance and client projects
 
 ---
 
